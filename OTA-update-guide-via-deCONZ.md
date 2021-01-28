@@ -16,11 +16,11 @@ Then you can switch to its tab (highlighted).
 
 ![ota_update_4](https://user-images.githubusercontent.com/19816049/105398968-410e5080-5c23-11eb-9f4d-92047add0d8a.png)
 
-4. Wait until the update finishes.  
+4. Wait until the update finishes (on default settings of 25ms packet spacing it takes around two hours).
  
 ![ota_update_5](https://user-images.githubusercontent.com/19816049/105398953-3fdd2380-5c23-11eb-8354-2856328aa757.png)
 
-5. Device then should restart itself and boost button should start flashing red. This means that firmware update is being applied.
+5. Device then should restart itself and boost button should start flashing red. This means that firmware update is being applied. Usually it takes a few minutes.
 
 ![ota_update_6](https://user-images.githubusercontent.com/19816049/105848410-3830cc80-5fdf-11eb-94d5-5d40830e3226.png)
 
